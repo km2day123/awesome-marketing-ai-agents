@@ -175,6 +175,7 @@ AI tools for visual content creation.
 | [Runway](https://runwayml.com) | AI video generation and editing. | Freemium |
 | [Synthesia](https://synthesia.io) | AI video generation with realistic avatars. | Paid |
 | [HeyGen](https://heygen.com) | AI spokesperson videos from text. | Freemium |
+| [Kling AI](https://kling.ai) | AI video, image, storyboard, and motion generation with official OAuth 2.1 MCP server. | Freemium |
 | [Descript](https://descript.com) | Video/podcast editing with AI transcription and overdub. | Freemium |
 | [Pictory](https://pictory.ai) | Turn long-form content into short videos automatically. | Paid |
 
