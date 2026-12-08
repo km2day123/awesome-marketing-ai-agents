@@ -114,6 +114,7 @@ AI-powered email creation and optimization.
 | [Rasa.io](https://rasa.io) | AI-personalized newsletters that learn subscriber preferences. | Paid |
 | [Phrasee](https://phrasee.co) | AI copywriting specifically optimized for email performance. | Paid |
 | [Lavender](https://lavender.ai) | AI email coach for sales emails with real-time scoring. | Freemium |
+| [FairValid](https://fairvalid.com) | Email verification and B2B contact discovery for AI-assisted workflows through an authenticated MCP connector. | Freemium |
 
 ---
 
