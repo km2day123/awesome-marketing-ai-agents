@@ -37,6 +37,7 @@ Platforms that connect multiple marketing tasks into automated workflows.
 | [Make](https://make.com) | Visual workflow builder with deep integrations. More flexible than Zapier for complex scenarios. | Freemium |
 | [n8n](https://n8n.io) | Open-source workflow automation. Self-host or use cloud. | Free/Paid |
 | [Activepieces](https://activepieces.com) | Open-source Zapier alternative with AI pieces built in. | Free/Paid |
+| [Lead Scorer MCP](https://lead-scorer.com/mcp-server) | Connect your AI agent to market monitoring, LinkedIn content scheduling, prospecting and opportunity tracking in one CRM. | Freemium |
 
 ---
 
