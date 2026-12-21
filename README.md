@@ -176,6 +176,7 @@ AI tools for visual content creation.
 | [Synthesia](https://synthesia.io) | AI video generation with realistic avatars. | Paid |
 | [HeyGen](https://heygen.com) | AI spokesperson videos from text. | Freemium |
 | [Descript](https://descript.com) | Video/podcast editing with AI transcription and overdub. | Freemium |
+| [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) | Create a narrated product-video draft from a brief and references, then revise the draft by task ID. | Paid, metered |
 | [Pictory](https://pictory.ai) | Turn long-form content into short videos automatically. | Paid |
 
 ---
