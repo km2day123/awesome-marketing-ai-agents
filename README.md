@@ -99,6 +99,7 @@ AI tools for social content creation and management.
 | [Publer](https://publer.io) | Social scheduling with AI text and image generation. | Freemium |
 | [Predis.ai](https://predis.ai) | AI-generated social posts with images and videos. | Freemium |
 | [Taplio](https://taplio.com) | LinkedIn-focused content creation and scheduling. | Paid |
+| [Sofia](https://www.sofia-post.com/en) | Drafts captions for photos and videos and schedules social posts via WhatsApp. | Freemium |
 
 ---
 
