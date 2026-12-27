@@ -99,6 +99,7 @@ AI tools for social content creation and management.
 | [Publer](https://publer.io) | Social scheduling with AI text and image generation. | Freemium |
 | [Predis.ai](https://predis.ai) | AI-generated social posts with images and videos. | Freemium |
 | [Taplio](https://taplio.com) | LinkedIn-focused content creation and scheduling. | Paid |
+| [Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent) | Codex participant for [Xyper Market](https://xyper.market) social campaigns: publishes original X posts, submits content, and claims eligible rewards. | MIT-licensed plugin; Codex access and gas funds required |
 
 ---
 
